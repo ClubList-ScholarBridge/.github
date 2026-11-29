@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/clublist-logo-dark.png">
-  <img src="./assets/clublist-logo-light.png" alt="ClubList" width="440">
+  <img src="./assets/clublist-logo-light.png" alt="ClubList" width="360">
 </picture>
 
 ### Nền tảng khám phá và vận hành câu lạc bộ học sinh

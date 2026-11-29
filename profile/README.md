@@ -96,7 +96,6 @@ flowchart LR
 | Repository | Nội dung |
 | :--- | :--- |
 | [**feedback**](https://github.com/ClubList-ScholarBridge/feedback) | Báo lỗi, đề xuất tính năng và lộ trình phát triển |
-| [**status**](https://github.com/ClubList-ScholarBridge/status) | Theo dõi uptime tự động; [trang trạng thái](https://clublist-scholarbridge.github.io/status/) |
 | [**press-kit**](https://github.com/ClubList-ScholarBridge/press-kit) | Logo, màu sắc, phông chữ và thông tin giới thiệu chính thức |
 
 ---

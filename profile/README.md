@@ -91,6 +91,16 @@ flowchart LR
 
 ---
 
+## 📦 Trong tổ chức này
+
+| Repository | Nội dung |
+| :--- | :--- |
+| [**feedback**](https://github.com/ClubList-ScholarBridge/feedback) | Báo lỗi, đề xuất tính năng và lộ trình phát triển |
+| [**status**](https://github.com/ClubList-ScholarBridge/status) | Theo dõi uptime tự động; [trang trạng thái](https://clublist-scholarbridge.github.io/status/) |
+| [**press-kit**](https://github.com/ClubList-ScholarBridge/press-kit) | Logo, màu sắc, phông chữ và thông tin giới thiệu chính thức |
+
+---
+
 ## 🤝 Về dự án
 
 ClubList là một sản phẩm của **ScholarBridge**, một dự án công nghệ giáo dục độc lập do cộng đồng học sinh phát triển. ClubList không đại diện cho tiếng nói chính thức và không trực thuộc Ban giám hiệu các trường.

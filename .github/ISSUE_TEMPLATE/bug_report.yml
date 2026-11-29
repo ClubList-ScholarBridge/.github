@@ -1,0 +1,63 @@
+name: 🐞 Báo lỗi
+description: Một chức năng của ClubList hoặc Selub không hoạt động như mong đợi.
+title: "[Lỗi] "
+labels: ["lỗi"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cảm ơn bạn đã báo lỗi! Đừng ghi mật khẩu, mã đăng nhập hay thông tin cá nhân của người khác vào đây.
+        Với lỗ hổng bảo mật, hãy làm theo [SECURITY.md](https://github.com/ClubList-ScholarBridge/.github/blob/main/SECURITY.md).
+  - type: dropdown
+    id: area
+    attributes:
+      label: Khu vực
+      options:
+        - Trang công khai (CLB, trường, bài đăng, sự kiện)
+        - Tuyển thành viên
+        - Cẩm nang CLB
+        - Selub (trợ lý AI)
+        - Trang quản trị CLB
+        - Đăng nhập và tài khoản
+        - Khác
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Đường dẫn trang gặp lỗi
+      placeholder: https://clublist.scholarbridge.tech/...
+  - type: textarea
+    id: steps
+    attributes:
+      label: Các bước tái hiện
+      placeholder: |
+        1. Vào trang ...
+        2. Bấm ...
+        3. Thấy lỗi ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Bạn mong đợi điều gì, và thực tế đã xảy ra gì?
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Thiết bị
+      options:
+        - Máy tính
+        - Điện thoại
+        - Máy tính bảng
+  - type: input
+    id: browser
+    attributes:
+      label: Trình duyệt
+      placeholder: Chrome, Safari, Zalo/Facebook in-app...
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Ảnh chụp màn hình
+      description: Kéo thả ảnh vào đây. Che thông tin cá nhân nếu có.

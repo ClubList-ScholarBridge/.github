@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Đăng ký CLB/Dự án
+    url: https://clublist.scholarbridge.tech/dang-ky-clb
+    about: Đưa câu lạc bộ hoặc dự án của bạn lên ClubList.
+  - name: Hỗ trợ tài khoản và câu hỏi nhanh
+    url: https://www.facebook.com/clublist.scholarbridge
+    about: Nhắn fanpage ClubList.
+  - name: Báo lỗ hổng bảo mật
+    url: https://github.com/ClubList-ScholarBridge/.github/blob/main/SECURITY.md
+    about: Không mở issue công khai, hãy làm theo hướng dẫn trong SECURITY.md.

@@ -105,7 +105,7 @@ flowchart LR
 
 ClubList là một sản phẩm của **ScholarBridge**, một dự án công nghệ giáo dục độc lập do cộng đồng học sinh phát triển. ClubList không đại diện cho tiếng nói chính thức và không trực thuộc Ban giám hiệu các trường.
 
-Mã nguồn hiện để riêng tư. Muốn hợp tác, đưa CLB của bạn lên ClubList hoặc báo lỗi, hãy:
+Nếu bạn muốn hợp tác, đưa CLB của bạn lên ClubList hoặc báo lỗi, hãy:
 
 - gửi yêu cầu tại **[Đăng ký CLB/Dự án](https://clublist.scholarbridge.tech/dang-ky-clb)**;
 - nhắn **[fanpage ClubList](https://www.facebook.com/clublist.scholarbridge)**.

@@ -69,7 +69,7 @@ flowchart LR
 ![Cloudflare R2](https://img.shields.io/badge/Cloudflare_R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![AI SDK](https://img.shields.io/badge/AI_SDK-000000?style=flat-square&logo=vercel&logoColor=white)
-![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=flat-square&logo=amazon&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 </div>
@@ -78,7 +78,7 @@ flowchart LR
 
 ## 🔐 Engineering principles
 
-| | |
+| Nguyên tắc | Trong ClubList |
 | :--- | :--- |
 | **Authorization on the server** | Ba miền đăng nhập tách biệt: người dùng (Google), quản trị CLB và đội ngũ nền tảng. Mọi thao tác ghi đều kiểm tra phiên, vai trò và trạng thái CLB ở máy chủ; ẩn nút trên giao diện không bao giờ là ranh giới phân quyền. |
 | **Safe concurrent edits** | Hồ sơ CLB và Intro được ghi có phiên bản (optimistic concurrency), nên hai người sửa cùng lúc không ghi đè nhau. |

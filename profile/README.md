@@ -28,6 +28,7 @@
 | Đọc **Cẩm nang CLB** do đội ngũ biên tập | Mở đợt tuyển thành viên với form và lịch rõ ràng |
 | Theo dõi CLB yêu thích, nhận thông báo | Nhiều quản trị viên, phân quyền theo vai trò |
 | Hỏi **Selub**, trợ lý AI của ClubList | Nhờ Selub soạn nháp và đăng bài, luôn chờ bạn xác nhận |
+| Lưu bài đăng, sự kiện, cẩm nang; dùng tiếng Việt hoặc English, giao diện sáng hoặc tối | Giữ trang CLB riêng tư, xem trước và chỉ công khai khi đã sẵn sàng |
 
 ---
 
@@ -88,6 +89,114 @@ flowchart LR
 | **Media you can trust** | Ảnh tải lên qua vé ký số ngắn hạn; nội dung nhúng chỉ từ các nguồn đã duyệt. |
 | **Decisions on record** | Hơn 30 Architecture Decision Records, runbook vận hành và danh sách rủi ro đang mở được duy trì cùng mã nguồn. |
 | **Quality gates** | Mỗi thay đổi phải qua typecheck, lint, 1.000+ bài kiểm thử tự động, kiểm thử tích hợp cơ sở dữ liệu, quét lỗ hổng phụ thuộc và build production trước khi lên Production. |
+
+---
+
+## 🛤️ Hành trình phát triển
+
+<div align="center">
+
+![Bắt đầu](https://img.shields.io/badge/B%E1%BA%AFt_%C4%91%E1%BA%A7u-29.06.2026-0f172a?style=flat-square)
+![Production](https://img.shields.io/badge/L%C3%AAn_Production-18.07.2026-004ac6?style=flat-square)
+![Commits](https://img.shields.io/badge/commits-1.000%2B-2D3748?style=flat-square&logo=git&logoColor=white)
+![Pull requests](https://img.shields.io/badge/pull_requests-250-2D3748?style=flat-square&logo=github&logoColor=white)
+![ADR](https://img.shields.io/badge/ADR-30%2B-2D3748?style=flat-square)
+
+</div>
+
+```mermaid
+timeline
+    title ClubList · 2026
+    T6–T7 : Dòng code đầu tiên (29/06)
+          : Trang CLB và bảng điều khiển cho ban điều hành
+          : 🚀 Lên Production (18/07)
+    T8 : Intro Studio, tab Sự kiện và Dự án
+       : Trang tuyển thành viên
+       : Đăng nhập Google, theo dõi CLB
+       : Khám phá công bằng, Cẩm nang CLB
+    T9 : Writing Studio cho Cẩm nang
+       : Portal cho đội ngũ biên tập
+       : Ảnh và video trên Cloudflare R2
+       : Trợ lý AI đầu tiên
+    T10 : Nhập bài từ Facebook
+        : Bài nháp, thẻ CLB, tệp đính kèm
+        : 🌏 Giao diện tiếng Anh
+    T11 : Không gian Cộng đồng
+        : Giao diện tối
+        : ✨ Selub ra mắt
+        : Tuyển liên tục theo vị trí
+```
+
+<details open>
+<summary><b>Tháng 11 · Cộng đồng và Selub</b></summary>
+
+- **05/11:** Không gian *Cộng đồng* cho học sinh đã đăng nhập: thanh bên, danh sách CLB đang theo dõi, lưu bài đăng, sự kiện và cẩm nang.
+- **09/11:** Trang công khai được dựng sẵn từ trước, tải nhanh hơn.
+- **12–14/11:** Quản lý bài đăng và đợt tuyển gọn hơn cho ban điều hành; xem trước trước khi công khai.
+- **20/11:** Giao diện sáng, tối hoặc theo thiết bị.
+- **22/11:** ✨ **Selub** thay thế trợ lý AI cũ: trả lời bằng dữ liệu thật, mọi thao tác công khai đều qua thẻ xác nhận.
+- **23/11:** Lối tắt *Sự kiện* và *Tuyển thành viên* trong Cộng đồng; ghim bài nổi bật trên trang chủ.
+- **28/11:** Đợt rà soát chất lượng toàn hệ thống: đăng nhập, chỉnh sửa đồng thời, thông báo.
+- **29/11:** Đợt tuyển *liên tục* và thông tin riêng cho từng vị trí; bảng tin *Dành cho bạn* ưu tiên cơ hội đang mở; Selub đăng nhiều bài chỉ với một lần xác nhận.
+
+</details>
+
+<details>
+<summary><b>Tháng 10 · Bài đăng phong phú và song ngữ</b></summary>
+
+- **04/10:** Nhập ảnh từ bài đăng Facebook; thùng rác cho bài đăng.
+- **05/10:** Mỗi ảnh có thể kèm câu chuyện riêng.
+- **07/10:** Bài nháp, liên kết bài đăng với đợt tuyển và sự kiện, thêm cách sắp xếp CLB trong trang trường.
+- **09/10:** Thẻ phân loại CLB; tự đính kèm Google Form, Drive, Canva và PDF từ liên kết.
+- **10/10:** Linh vật mới cho trợ lý AI.
+- **12/10:** Trợ lý AI chạy trên Amazon Bedrock, có hạn mức sử dụng rõ ràng.
+- **20/10:** 🌏 Giao diện công khai bằng tiếng Anh.
+- **24/10:** Intro Studio có không gian quản lý thiết kế mới.
+- **26/10:** Dữ liệu có cấu trúc giúp công cụ tìm kiếm và trợ lý AI hiểu đúng về ClubList.
+
+</details>
+
+<details>
+<summary><b>Tháng 9 · Cẩm nang và nền tảng biên tập</b></summary>
+
+- **02/09:** Cổng chất lượng tự động: mọi thay đổi phải qua kiểm tra kiểu, lint và kiểm thử trước khi hợp nhất.
+- **03–06/09:** *Writing Studio* cho Cẩm nang: ảnh bìa, chủ đề hai cấp, mục lục, trình soạn thảo trực quan.
+- **05/09:** Tách riêng đăng nhập của học sinh, ban điều hành CLB và đội ngũ nền tảng; Portal biên tập với quy trình duyệt bài.
+- **09/09:** Trang chủ giới thiệu cẩm nang mới nhất và các bài đăng nổi bật.
+- **13/09:** Ảnh mới được lưu trên Cloudflare R2.
+- **24–27/09:** Nhúng video Facebook, tải video trực tiếp, quản lý sản phẩm của dự án.
+- **27/09:** Trợ lý AI đầu tiên của ClubList (bản thử nghiệm).
+
+</details>
+
+<details>
+<summary><b>Tháng 8 · Trang CLB của riêng bạn</b></summary>
+
+- **01/08:** Tab *Sự kiện* và *Dự án* cho từng CLB; hướng dẫn thiết lập trang lần đầu.
+- **03/08:** Chính sách quyền riêng tư và bước đồng ý bắt buộc.
+- **05/08:** Intro Studio: mẫu dựng sẵn, khối nội dung mới, nhúng booklet và PDF.
+- **06/08:** CLB mới ở chế độ riêng tư; một email quản trị nhiều CLB, phân quyền và chuyển quyền chủ CLB.
+- **12/08:** Mỗi đợt tuyển thành viên có trang riêng.
+- **24/08:** Lưu tới 5 thiết kế Intro và chọn một bản để công khai.
+- **25/08:** Học sinh đăng nhập bằng Google, chọn sở thích, theo dõi CLB và nhận thông báo.
+- **31/08:** Thuật toán khám phá CLB công bằng; ra mắt **Cẩm nang CLB**.
+
+</details>
+
+<details>
+<summary><b>Tháng 6–7 · Khởi đầu và ra mắt</b></summary>
+
+- **29/06:** Dòng code đầu tiên.
+- **01–10/07:** Trang chủ, trang trường, trang CLB; trình soạn thảo bài đăng và thư viện ảnh kéo thả.
+- **13–16/07:** Bảng điều khiển riêng cho ban điều hành CLB; toàn bộ trang công khai chạy trên dữ liệu thật.
+- **16–17/07:** Đăng ký CLB trực tuyến, duyệt yêu cầu, kích hoạt tài khoản và đặt lại mật khẩu qua email.
+- **18/07:** 🚀 **ClubList lên Production.**
+- **21–25/07:** Form đăng ký chi tiết hơn (loại tổ chức, mô hình hoạt động, phường xã sau sáp nhập); giới hạn tần suất truy cập; bộ nhớ đệm mới cho trang công khai.
+- **27/07:** Chống spam bằng Cloudflare Turnstile; trang CLB thiết kế lại với ảnh bìa kéo, căn và phóng to được.
+
+</details>
+
+**Tiếp theo:** mở rộng mạng lưới CLB và đưa ClubList tới nhiều học sinh hơn. Xem chi tiết và góp ý tại [lộ trình](https://github.com/ClubList-ScholarBridge/feedback) và [bảng lộ trình](https://github.com/orgs/ClubList-ScholarBridge/projects/2).
 
 ---
 
